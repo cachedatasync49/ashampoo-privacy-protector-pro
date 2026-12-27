@@ -62,3 +62,4 @@ Build one saved profile before you touch a real machine. Pick your browser clean
 Ashampoo Privacy Protector Pro is a product of Ashampoo GmbH and Co. KG. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:69cc372f1c -->
+
